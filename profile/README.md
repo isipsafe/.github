@@ -51,20 +51,20 @@ Everything below is open source. Pick the one that fits where you already work.
 ## Top 10 malicious IPs this week
 
 <!-- top-ips:start -->
-_Updated every Monday. Last update: 2026-11-30. The 10 addresses with the highest confidence score reported in the last 7 days._
+_Updated every Monday. Last update: 2026-12-07. The 10 addresses with the highest confidence score reported in the last 7 days._
 
 | # | IP address | Confidence | Reports | Country | Last reported | Categories |
 |---|---|---|---|---|---|---|
-| 1 | [`195.178.110.78`](https://isipsafe.com/ip/195.178.110.78) | 99% | 267 | AD | 2026-11-30 | dns-poisoning, ftp-brute-force, web-spam |
-| 2 | [`58.182.58.128`](https://isipsafe.com/ip/58.182.58.128) | 98% | 366 | SG | 2026-11-30 | dns-poisoning, ftp-brute-force, phishing |
-| 3 | [`193.47.62.69`](https://isipsafe.com/ip/193.47.62.69) | 98% | 529 | AD | 2026-11-30 | ftp-brute-force, phishing, voip-fraud |
-| 4 | [`2.57.122.150`](https://isipsafe.com/ip/2.57.122.150) | 97% | 396 | NL | 2026-11-30 | voip-fraud, web-spam, email-spam |
-| 5 | [`45.148.10.152`](https://isipsafe.com/ip/45.148.10.152) | 97% | 546 | AD | 2026-11-30 | dns-poisoning, ftp-brute-force, web-spam |
-| 6 | [`35.210.216.67`](https://isipsafe.com/ip/35.210.216.67) | 97% | 219 | BE | 2026-11-30 | ftp-brute-force, phishing, voip-fraud |
-| 7 | [`45.148.10.157`](https://isipsafe.com/ip/45.148.10.157) | 97% | 551 | AD | 2026-11-30 | dns-poisoning, web-spam, email-spam |
-| 8 | [`35.206.174.128`](https://isipsafe.com/ip/35.206.174.128) | 97% | 255 | BE | 2026-11-30 | ftp-brute-force, phishing, voip-fraud |
-| 9 | [`35.206.163.19`](https://isipsafe.com/ip/35.206.163.19) | 97% | 192 | BE | 2026-11-30 | ftp-brute-force, phishing, open-proxy |
-| 10 | [`35.210.208.132`](https://isipsafe.com/ip/35.210.208.132) | 97% | 225 | BE | 2026-11-30 | ftp-brute-force, phishing, open-proxy |
+| 1 | [`195.178.110.78`](https://isipsafe.com/ip/195.178.110.78) | 98% | 376 | AD | 2026-12-07 | dns-poisoning, ftp-brute-force, web-spam |
+| 2 | [`193.47.62.152`](https://isipsafe.com/ip/193.47.62.152) | 97% | 198 | AD | 2026-12-07 | ftp-brute-force, phishing, open-proxy |
+| 3 | [`103.248.120.6`](https://isipsafe.com/ip/103.248.120.6) | 97% | 400 | IN | 2026-12-07 | dns-poisoning, web-spam, email-spam |
+| 4 | [`193.47.62.69`](https://isipsafe.com/ip/193.47.62.69) | 97% | 623 | AD | 2026-12-07 | ftp-brute-force, phishing, voip-fraud |
+| 5 | [`2.57.122.150`](https://isipsafe.com/ip/2.57.122.150) | 96% | 486 | NL | 2026-12-07 | voip-fraud, web-spam, email-spam |
+| 6 | [`81.192.46.49`](https://isipsafe.com/ip/81.192.46.49) | 96% | 337 | MA | 2026-12-07 | dns-poisoning, web-spam, email-spam |
+| 7 | [`35.206.181.209`](https://isipsafe.com/ip/35.206.181.209) | 96% | 355 | BE | 2026-12-07 | ftp-brute-force, phishing, open-proxy |
+| 8 | [`35.206.177.22`](https://isipsafe.com/ip/35.206.177.22) | 96% | 248 | BE | 2026-12-07 | ftp-brute-force, phishing, voip-fraud |
+| 9 | [`102.88.137.80`](https://isipsafe.com/ip/102.88.137.80) | 96% | 348 | NG | 2026-12-07 | dns-poisoning, web-spam, email-spam |
+| 10 | [`202.69.169.162`](https://isipsafe.com/ip/202.69.169.162) | 96% | 328 | PH | 2026-12-07 | dns-poisoning, web-spam, port-scan |
 
 Full list and live lookups: [isipsafe.com](https://isipsafe.com)
 <!-- top-ips:end -->
